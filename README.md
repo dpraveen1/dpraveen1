@@ -1,16 +1,39 @@
-## Hi there 👋
+## Hi, I'm Durga Praveen 👋
 
-<!--
-**dpraveen1/dpraveen1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a final-year B.Tech CSE student at KL University (DevOps specialization), graduating 2026. I build web apps and enjoy automating things with DevOps tools.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔧 Tech stack
+**Languages:** Java · Python · JavaScript · HTML/CSS  
+**DevOps:** Docker · Jenkins · Git · CI/CD  
+**Database:** MySQL · JDBC  
+**Cloud:** Microsoft Azure · Oracle Cloud  
+**Currently learning:** Kubernetes · GitHub Actions
+
+---
+
+### 💼 Experience
+- **Web Development Intern** — Aenexz Tech Pvt. Ltd. (Jan–Mar 2026)
+- **AI/ML Intern** — Edunet Foundation / APSSDC via IBM SkillsBuild (May–Jun 2024)
+
+---
+
+### 🏅 Certifications
+- Microsoft Certified: Azure Fundamentals (AZ-900)
+- Salesforce Certified AI Associate
+- Automation Anywhere RPA Certification
+- Oracle Cloud Infrastructure Certification
+
+---
+
+### 📌 Featured projects
+- **DevOps CI/CD Pipeline** — Automated build & deploy pipeline using Jenkins + Docker
+- **Task Manager Web App** — Full-stack app with Java backend + JS frontend
+- **ML Sentiment Classifier** — Python ML project from AI/ML internship
+
+---
+
+### 📫 Connect with me
+[LinkedIn](https://www.linkedin.com/in/durga-praveen-g/) · durgapraveengunnam@gmail.com  
+📍 Hyderabad, India | Open to full-time SDE / DevOps roles
